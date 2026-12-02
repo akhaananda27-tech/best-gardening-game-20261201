@@ -1,0 +1,35 @@
+/* Sunpatch Garden — page chrome around the canvas. The game itself is
+   drawn on the canvas; this only centers it and keeps it readable. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #2e4a22; }
+body {
+  font-family: "Noto Sans", "DejaVu Sans", sans-serif;
+  color: #fff8e6;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stage { padding: 12px; text-align: center; }
+canvas {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  background: #bfe8ff;
+}
+.help {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: #d9e8c9;
+}
+#selftest {
+  text-align: left;
+  background: #1c2f15;
+  color: #b8f0a0;
+  padding: 12px;
+  font: 14px monospace;
+  white-space: pre-wrap;
+}
